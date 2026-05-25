@@ -1,0 +1,20 @@
+{
+  "name": "marcin-hackathon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sobotni Hackathon u Marcina — 1-godzinne wyzwanie z GitHub Copilotem.",
+  "quote": "Wymień olej. — Marcin, każda sytuacja, zawsze.",
+  "motto": "Tu się remontuje auta, a nie wymyśla kółka.",
+  "scripts": {
+    "test": "node --test --experimental-strip-types tests/",
+    "test:pricing": "node --test --experimental-strip-types tests/pricing.test.ts",
+    "test:discount": "node --test --experimental-strip-types tests/discount.test.ts",
+    "start": "START_SERVER=1 node --experimental-strip-types src/server.ts"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "author": "Marcin Auto-Serwis",
+  "license": "MIT"
+}

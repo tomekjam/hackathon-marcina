@@ -1,0 +1,29 @@
+{
+  "// HACKATHON SETUP": "Te ustawienia włączają prompt files (zadanie B2 bonus) i stosują per-akcja custom instructions zgodne z konwencjami Marcina.",
+
+  "chat.promptFiles": true,
+
+  "github.copilot.chat.codeGenerationInstructions": [
+    {
+      "text": "Stosuj konwencje z .github/copilot-instructions.md. Result<T,E> zamiast throw. Branded types dla ID. snake_case w JSON. Pieniądze jako BIGINT w groszach. node:test dla testów."
+    }
+  ],
+
+  "github.copilot.chat.testGenerationInstructions": [
+    {
+      "text": "Używaj node:test i node:assert/strict. Nazwy testów zaczynaj od nazwy funkcji i opisuj scenariusz. Jedna asercja na test gdy możliwe. Bez vitest, bez jest."
+    }
+  ],
+
+  "github.copilot.chat.reviewSelectionInstructions": [
+    {
+      "text": "Bądź zwięzły. Wskazuj tylko: bezpieczeństwo null/undefined, off-by-one, brakujący error handling, naruszenia warstw (domain importujący z server.ts albo store) i odstępstwa od konwencji Result<T,E>. Pomijaj stylistyczne nity. Cytat Marcina: 'no to popatrz Pan, co tu nie pasuje'."
+    }
+  ],
+
+  "github.copilot.chat.commitMessageGenerationInstructions": [
+    {
+      "text": "Conventional commits: type(scope): subject. Tryb rozkazujący, pod 50 znaków, bez kropki na końcu. Typy: feat, fix, refactor, test, docs, chore, perf."
+    }
+  ]
+}
